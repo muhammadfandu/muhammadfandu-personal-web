@@ -36,9 +36,9 @@ export function Navigation() {
                 {item.label}
               </Link>
             ))}
-            <div className="pl-4 border-l border-gray-200 dark:border-gray-700">
+            {/* <div className="pl-4 border-l border-gray-200 dark:border-gray-700">
               <ThemeToggle />
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
