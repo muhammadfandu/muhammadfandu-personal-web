@@ -171,7 +171,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-20 md:py-24">
+      <section id="services" className="py-20 md:py-24 bg-gray-200 dark:bg-gray-950">
         <div className="max-w-6xl mx-auto px-6 md:px-8 lg:px-12">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 dark:text-white mb-6">

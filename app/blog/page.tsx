@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function BlogPage() {
   return (
-    <div className="min-h-screen py-16">
+    <div className="min-h-screen py-16 bg-gray-50 dark:bg-gray-900">
       <div className="max-w-6xl mx-auto px-6 md:px-8 lg:px-12">
         <header className="mb-16">
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-4">

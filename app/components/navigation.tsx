@@ -18,7 +18,7 @@ export function Navigation() {
       <div className="max-w-6xl mx-auto px-6 md:px-8 lg:px-12">
         <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0">
-            <Link href="/" className="text-xl font-semibold tracking-tight">
+            <Link href="/" className="text-xl text-gray-500 dark:text-gray-400 font-semibold tracking-tight">
               Muhammad Fandu
             </Link>
           </div>
